@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Edge Direct Link</title>
+    <style>
+      body {
+        max-width: 40rem;
+        margin: 2rem auto;
+        padding: 0 1rem 3rem;
+        font: 16px/1.5 system-ui, "Segoe UI", sans-serif;
+        color: #1a1d21;
+      }
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+      h2 {
+        margin-top: 1.6rem;
+        font-size: 1.15rem;
+      }
+      .meta {
+        color: #5c6570;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy for Edge Direct Link</h1>
+    <p class="meta">Last updated: 19 August 2026</p>
+
+    <p>
+      Edge Direct Link (“the extension”) is a Microsoft Edge browser extension.
+      This policy describes what information the extension handles and what it
+      does not.
+    </p>
+
+    <h2>What the extension does</h2>
+    <p>
+      The extension reads the URL of the current tab on your device so it can
+      detect ad or search redirectors (for example Bing <code>aclick</code> or
+      Google <code>/aclk</code>) and, if a nested <code>http</code> or
+      <code>https</code> destination is present, navigate that tab to the
+      destination. This is intended to recover from DNS-blocked tracker URLs
+      such as <code>ERR_NAME_NOT_RESOLVED</code>.
+    </p>
+
+    <h2>What we collect</h2>
+    <p>
+      The extension does <strong>not</strong> create an account, show ads, or
+      include analytics. It does <strong>not</strong> send your browsing
+      history, tab URLs, or extracted destinations to the developer or to any
+      analytics service.
+    </p>
+    <p>Processing happens on your device. The extension may store locally:</p>
+    <ul>
+      <li>On/off setting</li>
+      <li>Your list URL and any extra list URLs you enter</li>
+      <li>Extra domains you add in the popup</li>
+      <li>A copy of the downloaded domain list and its last-updated time</li>
+    </ul>
+    <p>
+      This data stays in Edge’s extension storage on your computer. It is not
+      uploaded to the developer.
+    </p>
+
+    <h2>Network requests</h2>
+    <p>
+      On install, about every 24 hours, and when you click <strong>Update now</strong>,
+      the extension fetches a plain-text domain list so it can recognize tracker
+      hosts. The default source is the
+      <a href="https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
+        >AdGuard DNS filter</a
+      >, which is operated by AdGuard, not by us. If you set a different list
+      URL or extra list URLs in the popup, those addresses are fetched instead
+      or in addition.
+    </p>
+    <p>
+      Those requests may expose your IP address to the list host in the ordinary
+      way any HTTPS download does. The extension does not attach your tab URLs
+      or browsing history to those requests. List files are treated as data
+      only; remote JavaScript is not downloaded or executed.
+    </p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li>
+        <code>webNavigation</code> — see main-frame URLs and navigation errors
+        so a nested destination can be extracted
+      </li>
+      <li>
+        <code>tabs</code> — open the extracted destination in the same tab
+      </li>
+      <li>
+        <code>storage</code> and <code>unlimitedStorage</code> — save settings
+        and the domain list on your device
+      </li>
+      <li><code>alarms</code> — refresh the domain list about once a day</li>
+      <li>
+        <code>&lt;all_urls&gt;</code> — read query strings on tracker URLs and
+        download the domain list
+      </li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      The extension is not directed at children and does not knowingly collect
+      personal information from children.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy changes, the date at the top of this page will be updated.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy:
+      <a href="mailto:dankwon@outlook.com">dankwon@outlook.com</a>
+    </p>
+  </body>
+</html>
