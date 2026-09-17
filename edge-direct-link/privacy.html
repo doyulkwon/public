@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy Policy — Edge Direct Link</title>
+    <title>Privacy Policy — Ad Redirect Remover</title>
     <style>
       body {
         max-width: 40rem;
@@ -30,13 +30,14 @@
     </style>
   </head>
   <body>
-    <h1>Privacy Policy for Edge Direct Link</h1>
-    <p class="meta">Last updated: 19 August 2026</p>
+    <h1>Privacy Policy for Ad Redirect Remover</h1>
+    <p class="meta">Last updated: 16 September 2026</p>
 
     <p>
-      Edge Direct Link (“the extension”) is a Microsoft Edge browser extension.
-      This policy describes what information the extension handles and what it
-      does not.
+      Ad Redirect Remover (“the extension”) is a browser extension for Microsoft
+      Edge and Firefox (desktop and Android). This policy describes what
+      information the extension handles and what it does not. It does not run
+      on iOS Edge or iOS Firefox.
     </p>
 
     <h2>What the extension does</h2>
@@ -45,8 +46,11 @@
       detect ad or search redirectors (for example Bing <code>aclick</code> or
       Google <code>/aclk</code>) and, if a nested <code>http</code> or
       <code>https</code> destination is present, navigate that tab to the
-      destination. This is intended to recover from DNS-blocked tracker URLs
-      such as <code>ERR_NAME_NOT_RESOLVED</code>.
+      destination. This works with or without an ad blocker: listed tracker
+      hosts are unwrapped before the page loads. If a tracker is blocked at
+      DNS or by a client filter but is not on the list yet, the extension can
+      still recover after a navigation error such as
+      <code>ERR_NAME_NOT_RESOLVED</code>.
     </p>
 
     <h2>What we collect</h2>
@@ -64,8 +68,8 @@
       <li>A copy of the downloaded domain list and its last-updated time</li>
     </ul>
     <p>
-      This data stays in Edge’s extension storage on your computer. It is not
-      uploaded to the developer.
+      This data stays in the browser’s extension storage on your device. It is
+      not uploaded to the developer.
     </p>
 
     <h2>Network requests</h2>
@@ -102,7 +106,9 @@
       <li><code>alarms</code> — refresh the domain list about once a day</li>
       <li>
         <code>&lt;all_urls&gt;</code> — read query strings on tracker URLs and
-        download the domain list
+        download the domain list. On Firefox for Android, you may need to tap
+        <strong>Grant access</strong> in the popup if site access was not
+        granted at install.
       </li>
     </ul>
 
